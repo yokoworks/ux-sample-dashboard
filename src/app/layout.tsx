@@ -16,9 +16,9 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Staff Schedule Demo | Yoko Shiina — UX Architect',
+  title: 'Staff Schedule Demo | Sola Studio',
   description:
-    'An interactive staff scheduling demo by Yoko Shiina, UX Architect, demonstrating CSV validation, update feedback, and recovery flows.',
+    'An interactive staff scheduling demo by Sola Studio, demonstrating CSV validation, update feedback, and recovery flows.',
   robots: {
     index: false,
   },

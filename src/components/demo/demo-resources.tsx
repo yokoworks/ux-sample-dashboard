@@ -31,23 +31,16 @@ export function DemoResources() {
 export function DemoFooter() {
   return (
     <footer className={`page-container ${styles.footer}`}>
-      <p>© 2026 Yoko Shiina</p>
+      <p>© 2026 Sola Studio</p>
       <nav aria-label="Project resources">
         <ul className={styles.links}>
-          <li>
-            <a href="https://github.com/yokoworks/ux-sample-dashboard">
-              GitHub
-            </a>
-          </li>
           <li>
             <a href="https://www.figma.com/design/mLdmFMaurH8tFL0VwA6TuK/Linden-Bakery---Caf%C3%A9---Staff-Schedule-Dashboard?node-id=0-1">
               Figma
             </a>
           </li>
           <li>
-            <a href="https://ux.solastudio.studio/spec-sample">
-              Interactive specification
-            </a>
+            <a href="https://solastudio.studio/">Sola Studio</a>
           </li>
         </ul>
       </nav>
